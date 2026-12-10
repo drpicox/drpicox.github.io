@@ -65,7 +65,7 @@ months = weather-months station: X4
 only = keep &quot;Only one season&quot; table: months column: season is: equals value: which
 whole = keep &quot;Only the months measured whole&quot; table: only column: whole is: equals value: yes
 years = group &quot;A year a row&quot; table: whole by: year value: tn how: mean
-lines &quot;The season's mean night, year by year&quot; table: years x: year y: tn
+lines &quot;The season's mean night, year by year&quot; table: years x: year y: tn line: trend.line
 trend = trend table: years y: tn
 readout &quot;Each decade&quot; value: trend.per-ten unit: °C about: &quot;along the straight line fitted through the years&quot;
 
@@ -102,7 +102,7 @@ readout &quot;Each decade, every point together&quot; value: trend.per-ten unit:
 start = dial &quot;From&quot; value: 1780
 years = barcelona-years
 kept = keep &quot;From the dial's year on&quot; table: years column: year is: at-least value: start
-lines &quot;Barcelona's mean temperature, year by year&quot; table: kept x: year y: mean
+lines &quot;Barcelona's mean temperature, year by year&quot; table: kept x: year y: mean line: trend.line
 trend = trend table: kept y: mean
 readout &quot;Each decade&quot; value: trend.per-ten unit: °C about: &quot;along the straight line fitted through the years from the dial's on&quot;
 
@@ -289,7 +289,7 @@ months = weather-months station: X4
 only = keep &quot;Only one season&quot; table: months column: season is: equals value: which
 whole = keep &quot;Only the months measured whole&quot; table: only column: whole is: equals value: yes
 years = group &quot;A year a row&quot; table: whole by: year value: tn how: mean
-lines &quot;The season's mean night, year by year&quot; table: years x: year y: tn
+lines &quot;The season's mean night, year by year&quot; table: years x: year y: tn line: trend.line
 trend = trend table: years y: tn
 readout &quot;Each decade&quot; value: trend.per-ten unit: °C about: &quot;along the straight line fitted through the years&quot;</code></pre></details><details class="bp-text" id="a-working-day-in-no2"><summary>A working day, in NO2</summary><p>The table the NO2 page draws, made of its parts: a measuring point's mean at every hour of the day in every month of the year. Monday to Friday has a shape a weekend has not; choose the days on the board. The network numbers its hours 1 to 24, and does not say by which clock.</p><pre><code>where = dial &quot;Measuring point&quot; value: 08019043
 days = dial &quot;Days&quot; value: workdays
@@ -310,7 +310,7 @@ trend = trend table: whole y: no2
 readout &quot;Each decade, every point together&quot; value: trend.per-ten unit: µg/m³</code></pre></details><details class="bp-text" id="barcelona-since-1780"><summary>Barcelona since 1780</summary><p>The longest series the site keeps: Barcelona's mean temperature every year since 1780, the Meteocat's, and the straight line through the years from the dial's on, as the change it makes each decade. Turn the dial to see how much the line depends on where it starts.</p><pre><code>start = dial &quot;From&quot; value: 1780
 years = barcelona-years
 kept = keep &quot;From the dial's year on&quot; table: years column: year is: at-least value: start
-lines &quot;Barcelona's mean temperature, year by year&quot; table: kept x: year y: mean
+lines &quot;Barcelona's mean temperature, year by year&quot; table: kept x: year y: mean line: trend.line
 trend = trend table: kept y: mean
 readout &quot;Each decade&quot; value: trend.per-ten unit: °C about: &quot;along the straight line fitted through the years from the dial's on&quot;</code></pre></details><details class="bp-text" id="does-the-heat-bring-the-no2"><summary>Does the heat bring the NO2?</summary><p>The Meteocat's weather station and the Generalitat's measuring point in one town, month by month. As measured, warm months have less NO2 than cold ones: that is the season, which both follow. Each month less its month's mean takes the season out, and less its year's mean too takes out the years, along which the air has got cleaner and the weather warmer; what is left can have the other sign. A correlation says what goes with what, never why. Badalona, Sabadell, Girona and Tarragona have both.</p><pre><code>town = dial &quot;Weather station&quot; value: WU
 point = dial &quot;Measuring point&quot; value: 08015021
@@ -448,7 +448,7 @@ bars &quot;Your picture&quot; table: mine</code></pre></details></div></div>
 <form class="prompt"><span class="ps1">~/projects/blueprints $</span><span class="line"><input type="text" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Command"><span class="cursor" aria-hidden="true"></span><span class="suggest" aria-hidden="true">help</span></span></form>
 </div>
 </section>
-<script type="module" src="/assets/main-DQug9-BI.js"></script>
+<script type="module" src="/assets/main-CzCpjwrp.js"></script>
 <script data-goatcounter="https://drpicox.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
