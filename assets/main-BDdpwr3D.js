@@ -1870,8 +1870,10 @@ what the history knows of that file: how often it has changed, what it
 changes with, and whether a test holds what they agree on — the panel beside
 the picture, said at the moment it matters. Of a file the history does not
 know yet, it is told the rules every file keeps, and whether any test imports
-it yet. It cannot commit, nor end its turn, while the type check or the tests
-are red, and a check that runs out of time counts as red; the checks that
+it yet. It cannot commit while the type check or the tests are red, and a
+turn that would end red is sent back to mend it, until a red it cannot mend
+is left for the person to see; a check that runs out of time counts as red;
+the checks that
 read the history read it as the deploy will write it, with what is being
 committed in it. Then, after every push, the deploy breaks the lines that
 push changed on purpose, one small change at a time, \`===\` into \`!==\`, \`&&\`
@@ -2015,7 +2017,7 @@ and Undo still takes them back one by one, for as long as you stay on the
 page.
 **Link** copies a link that opens a blueprint as you left it; one to a
 blueprint of your own carries its name, and whoever opens it finds it
-among theirs, under that name.
+among theirs, under that name, numbered if they already have one so called.
 
 Twenty to start from, each a working blueprint, in the editor's
 **Examples** menu or here:
@@ -2031,16 +2033,17 @@ scatter, a heat map, a histogram, a table, a number, the source in its boxes
 and tangled, a program's own — and read every kind of data the site keeps.
 A trend gives the straight line it fits as well as how much it changes:
 wired into the fitted line of bars or lines of the same two columns, as in
-the first example, it is drawn over them where it was fitted, with the
-change it makes each decade beside it — over bars, while they stand in
-order of the years, none missing between them, since over any others it
+the first example, it is drawn over them where it was fitted, with how
+much it changes beside it, each decade along the years — over bars, while
+they stand in order, none missing between them, since over any others it
 would not be straight; and a number handed one of its
 figures says it with its sign, what it is for and which way it goes: more
 each decade, or less. A dial of the board says under it what the value
 chosen is, where its name does not: what a kind of day counts, at the
 threshold its node counts by; and offers
-every station at once only where what it turns is not drawn as bars or a
-single line, which would stand every station's years on one another. Under
+every station at once only where what it turns is not drawn as bars, or as
+lines not split one a station, which would stand every station's years on
+one another. Under
 a picture, the board names the few rows a step before it left out of what
 it shows, and which step: the years not measured whole, under the change
 each decade of the first example.
